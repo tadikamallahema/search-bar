@@ -1,0 +1,27 @@
+.app{
+  font-family: sans-serif;
+  align-items: center;
+  /* background-color: aquamarine; */
+  overflow-x:hidden;
+}
+.search-input {
+  width:500px;
+  padding:5px;
+  margin-left: 300px;
+}
+.res-con{
+  width: 500px;
+  margin: auto;
+  border: 1px solid black;
+  padding: 5px;
+  max-height: 200px;
+  overflow-y:scroll;
+}
+.result{
+  display: block;
+  padding: 5px;
+}
+.result:hover{
+  background-color: rgb(185, 197, 193);
+  cursor: pointer;
+}
